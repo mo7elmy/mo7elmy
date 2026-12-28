@@ -1,4 +1,4 @@
-gif: hole
+gif: eaten
 name: محمود
 name dvd: mahmoud
 date: hijri
