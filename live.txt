@@ -1,7 +1,3 @@
-gif: hole
-name: محمود
-name dvd: mahmoud
-date: hijri
+gif: eaten
+name: Mahmoud
 timezone: Africa/Cairo
-shift: 0
-lantern: on
